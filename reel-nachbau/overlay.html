@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!--
+  Overlay-Ebene für den 3D-Reel (1080x1920, transparenter Hintergrund).
+  Wird von scripts/render_overlay.py Frame für Frame gescreenshottet:
+    window.TL = timeline.json  (vorher injiziert)
+    window.setTime(t)          (Sekunden)
+  Fonts: npm i @fontsource/amiri @fontsource/amiri-quran @fontsource/lora @fontsource/montserrat
+  (node_modules liegt neben diesem HTML im Arbeitsordner)
+-->
+<style>
+@font-face{font-family:Amiri;font-weight:400;src:url(node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2)}
+@font-face{font-family:Amiri;font-weight:700;src:url(node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2)}
+@font-face{font-family:AmiriQ;font-weight:400;src:url(node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff2)}
+@font-face{font-family:LoraS;font-style:italic;font-weight:400;src:url(node_modules/@fontsource/lora/files/lora-latin-400-italic.woff2)}
+@font-face{font-family:LoraS;font-style:italic;font-weight:700;src:url(node_modules/@fontsource/lora/files/lora-latin-700-italic.woff2)}
+@font-face{font-family:Mont;font-weight:700;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Mont;font-weight:900;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+
+:root{
+  --gold:#E8C35E;          /* aktives Karaoke-Wort, Akzentbalken */
+  --gold2:#D9B45A;         /* Sprecher-Balken / Pill-Balken */
+  --dim:rgba(255,255,255,.40); /* noch nicht gesprochene Wörter */
+  --red:#FF2E45;           /* Hook-Neon */
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
+body{position:relative;color:#fff;-webkit-font-smoothing:antialiased}
+
+/* --- Abdunklung oben links (hinter Logo + Sprecher) und unten (hinter Untertiteln) --- */
+#shadeTop{position:absolute;left:0;top:150px;width:760px;height:520px;
+  background:radial-gradient(ellipse 70% 60% at 18% 55%,rgba(0,0,0,.42),rgba(0,0,0,0) 70%)}
+#shadeBot{position:absolute;left:0;right:0;bottom:0;height:900px;
+  background:linear-gradient(to top,rgba(0,0,0,.62) 0%,rgba(0,0,0,.42) 28%,rgba(0,0,0,.12) 60%,rgba(0,0,0,0) 100%)}
+
+/* --- Logo (immer weiß) --- */
+#logo{position:absolute;left:58px;top:220px;width:178px;opacity:.97;
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+
+/* --- Sprecher-Label oben links --- */
+#spk{position:absolute;left:62px;top:462px;padding-left:16px;border-left:3px solid var(--gold2);
+  transition:none}
+#spk .ar{font:700 40px/1.15 Amiri;direction:rtl;text-align:left;white-space:nowrap;
+  text-shadow:0 2px 8px rgba(0,0,0,.55)}
+#spk .ar small{font:400 17px Amiri;color:var(--gold);margin-right:8px;vertical-align:middle}
+#spk .en{margin-top:8px;font:800 14.5px/1.45 Mont;letter-spacing:.17em;text-transform:uppercase;
+  color:#EEE7D6;max-width:320px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+
+/* --- Untertitel-Block (unten verankert) --- */
+#sub{position:absolute;left:60px;width:880px;bottom:292px;display:flex;flex-direction:column;
+  align-items:center;text-align:center}
+#sub .ar{font:700 52px/1.5 Amiri;direction:rtl;max-width:860px;
+  text-shadow:0 2px 10px rgba(0,0,0,.55)}
+#sub .ar span{color:var(--dim);transition:none}
+#sub .ar span.past{color:#fff}
+#sub .ar span.now{color:var(--gold);text-shadow:0 0 14px rgba(232,195,94,.35),0 2px 10px rgba(0,0,0,.55)}
+#sub .ar.quran{font:400 54px/1.7 AmiriQ;color:#F6F1E4}
+#sub .ar.quran span,#sub .ar.quran span.past{color:#F6F1E4}
+#sub .de{margin-top:0;font:italic 700 53px/1.16 LoraS;max-width:880px;
+  text-shadow:0 2px 3px rgba(0,0,0,.6),0 4px 16px rgba(0,0,0,.5)}
+#sub .en{margin-top:8px;font:italic 400 29px/1.28 LoraS;color:rgba(238,233,222,.86);max-width:860px;
+  text-shadow:0 1px 6px rgba(0,0,0,.6)}
+#sub .pill{margin-top:20px;display:inline-flex;align-items:center;gap:0;
+  background:rgba(16,16,20,.60);border-radius:7px;padding:7px 18px 8px 0;
+  font:700 25.5px/1 Mont;letter-spacing:.012em;color:#F4F1EA;white-space:nowrap}
+#sub .pill i{display:block;width:4px;height:34px;margin:0 14px 0 0;border-radius:3px;background:var(--gold2)}
+#sub .ref{margin-top:14px;font:800 18px/1 Mont;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+
+/* --- Hook: Warn-Chip oben + Neon-Karte unten + rotes X --- */
+#chip{position:absolute;left:50%;top:232px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;
+  padding:12px 22px;border:2px solid #E0303F;border-radius:11px;background:rgba(44,16,22,.88);
+  box-shadow:0 6px 18px rgba(0,0,0,.35)}
+#chip .tri{font:900 30px Mont;color:#F7C948}
+#chip .l1{font:900 24px/1.05 Mont;color:#fff;letter-spacing:.02em}
+#chip .l2{font:800 18px/1.25 Mont;color:#FF8C8C;letter-spacing:.11em}
+#chip .ar{font:700 34px Amiri;margin-left:18px}
+#card{position:absolute;left:50%;top:1318px;width:680px;transform:translateX(-50%);text-align:center;
+  padding:22px 26px 24px;border:3px solid var(--red);border-radius:26px;background:rgba(118,14,28,.58);backdrop-filter:blur(3px);
+  box-shadow:0 0 14px var(--red),0 0 42px rgba(255,46,69,.55),inset 0 0 26px rgba(255,46,69,.32)}
+#card .t{font:700 100px/1.1 Amiri;direction:rtl;text-shadow:0 0 14px rgba(255,70,90,.95),0 0 30px rgba(255,46,69,.55)}
+#card .s{font:700 42px/1.3 Amiri;direction:rtl;margin-top:2px}
+#card .l1{margin-top:12px;font:900 30px/1.1 Mont;letter-spacing:.1em;color:#FFE4E4;white-space:nowrap}
+#card .l2{margin-top:8px;font:800 18px/1.1 Mont;letter-spacing:.22em;color:rgba(255,206,206,.88)}
+#xmark{position:absolute;left:-40px;top:420px;width:520px;height:520px;mix-blend-mode:screen}
+#xmark b{position:absolute;left:50%;top:50%;width:640px;height:68px;margin:-34px 0 0 -320px;border-radius:6px;
+  background:rgba(255,30,60,.74);box-shadow:0 0 34px rgba(255,30,70,.85),0 0 110px rgba(255,70,140,.55);filter:blur(2.5px)}
+#xmark b:nth-child(1){transform:rotate(45deg)} #xmark b:nth-child(2){transform:rotate(-45deg)}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<div id="shadeTop"></div><div id="shadeBot"></div>
+<div id="xmark" class="hide"><b></b><b></b></div>
+<img id="logo" src="assets/logo-gestapelt-weiss.svg">
+<div id="spk"><div class="ar"></div><div class="en"></div></div>
+<div id="chip" class="hide"><span class="tri">⚠</span><div><div class="l1"></div><div class="l2"></div></div><span class="ar"></span></div>
+<div id="card" class="hide"><div class="t"></div><div class="s"></div><div class="l1"></div><div class="l2"></div></div>
+<div id="sub"><div class="ar"></div><div class="de"></div><div class="en"></div><div class="pill"><i></i><span></span></div><div class="ref"></div></div>
+
+<script>
+/* ---------- Hilfen ---------- */
+const $=s=>document.querySelector(s);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+// Ein-/Ausblende-Faktor für ein Intervall [a,b] mit fi/fo Sekunden
+function vis(t,a,b,fi=.22,fo=.18){ if(t<a||t>b) return 0; return Math.min(ease(clamp((t-a)/fi)),ease(clamp((b-t)/fo))); }
+function setVis(el,v,dy=10,blur=6){
+  el.style.opacity=v; el.style.transform=(el.id==='chip'||el.id==='card')?
+    `translateX(-50%) translateY(${(1-v)*dy}px)`:`translateY(${(1-v)*dy}px)`;
+  el.style.filter=v<1?`blur(${(1-v)*blur}px)`:'none';
+}
+let lastSeg=null,lastSpk=null;
+
+/* Wort-Zeiten: wenn seg.words fehlt -> gleichmäßig nach Zeichenlänge verteilen */
+function wordTimes(seg){
+  if(seg.words) return seg.words;               // [{w:"...", t:12.3}, ...]
+  const ws=seg.ar.split(/\s+/).filter(Boolean);
+  const L=ws.reduce((s,w)=>s+w.length,0); const span=(seg.end-seg.start)*0.92;
+  let acc=seg.start; return ws.map(w=>{const o={w,t:acc}; acc+=span*w.length/L; return o;});
+}
+
+window.setTime=function(t){
+  const TL=window.TL;
+  /* Hook (Intro) */
+  const H=TL.hook; const hv=H?vis(t,H.start,H.end,.25,.35):0;
+  ['#chip','#card'].forEach(s=>{const e=$(s); e.classList.toggle('hide',hv<=0); if(hv>0) setVis(e,hv,14,8);});
+  if(H&&hv>0){
+    $('#chip .l1').textContent=H.chip1; $('#chip .l2').textContent=H.chip2; $('#chip .ar').textContent=H.chipAr;
+    $('#card .t').textContent=H.title; $('#card .s').textContent=H.titleSub;
+    $('#card .l1').textContent=H.de; $('#card .l2').textContent=H.de2||'';
+  }
+  const xv=H&&H.xEnd?vis(t,H.start,H.xEnd,.12,.25):0;
+  $('#xmark').classList.toggle('hide',xv<=0);
+  if(xv>0){ const pop=1+0.18*(1-ease(clamp((t-H.start)/.25))); $('#xmark').style.opacity=xv*(.85+.15*Math.sin(t*9));
+    $('#xmark').style.transform=`scale(${pop})`; }
+
+  /* Sprecher-Label */
+  const sp=TL.speakers.find(s=>t>=s.start&&t<=s.end);
+  const spk=$('#spk');
+  if(sp){ if(sp!==lastSpk){ spk.querySelector('.ar').innerHTML=`${sp.ar} <small>${sp.honor||''}</small>`;
+            spk.querySelector('.en').textContent=sp.en; lastSpk=sp; }
+          setVis(spk,vis(t,sp.start,sp.end,.35,.3),0,5); }
+  else spk.style.opacity=0;
+  $('#logo').style.opacity=(TL.logoFrom!==undefined&&t<TL.logoFrom)?0:.97;
+
+  /* Untertitel */
+  const seg=TL.segments.find(s=>t>=s.start&&t<=s.end);
+  const sub=$('#sub');
+  if(!seg){ sub.style.opacity=0; return; }
+  if(seg!==lastSeg){
+    const ar=sub.querySelector('.ar');
+    ar.className='ar'+(seg.quran?' quran':'');
+    ar.style.display=seg.ar&&!seg.hideAr?'block':'none';
+    seg._wt=seg.ar?wordTimes(seg):[];
+    ar.innerHTML=seg._wt.map(o=>`<span>${o.w}</span>`).join(' ');
+    sub.querySelector('.de').innerHTML=seg.de||''; sub.querySelector('.de').style.display=seg.de?'block':'none';
+    sub.querySelector('.en').textContent=seg.en||''; sub.querySelector('.en').style.display=seg.en?'block':'none';
+    const pill=sub.querySelector('.pill'), ref=sub.querySelector('.ref');
+    pill.style.display=seg.quran?'none':'inline-flex'; pill.querySelector('span').textContent=seg.by||(sp?sp.pill:'');
+    ref.style.display=seg.quran?'block':'none'; ref.textContent=seg.ref||'';
+    lastSeg=seg;
+  }
+  setVis(sub,vis(t,seg.start,seg.end,.25,.2),8,6);
+  /* Karaoke: vergangene Wörter weiß, aktuelles gold, kommende gedimmt (nicht bei Quran) */
+  if(!seg.quran){
+    const spans=sub.querySelectorAll('.ar span');
+    let k=-1; seg._wt.forEach((o,i)=>{ if(t>=o.t) k=i; });
+    spans.forEach((s,i)=>{ s.className=i<k?'past':(i===k?'now':''); });
+  }
+};
+</script>
+</body>
+</html>

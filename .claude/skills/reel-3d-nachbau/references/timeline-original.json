@@ -1,0 +1,52 @@
+{
+  "_info": "Zeitachse des Originals (88,1 s, Audio wird 1:1 übernommen). Zeiten auf ±0,1 s aus dem Video gemessen, Wortzeiten für das Karaoke mit faster-whisper (word_timestamps) nachmessen. 'de' = deutsche Übersetzung (sinngetreu, vor Veröffentlichung von Ayman prüfen lassen). 'check' = Arabisch nur teilweise im Bild lesbar, per Gehör bestätigen.",
+  "duration": 88.1,
+  "logoFrom": 0,
+  "hook": {
+    "start": 0.0, "end": 2.27, "xEnd": 2.0,
+    "chip1": "ACHTUNG!", "chip2": "DAS GEBET AUFSCHIEBEN", "chipAr": "احذر",
+    "title": "تؤخّر الصلاة؟", "titleSub": "تأخير الصلاة عن وقتها",
+    "de": "SCHIEBST DU DAS GEBET AUF?", "de2": ""
+  },
+  "speakers": [
+    {"start": 2.27,  "end": 12.74, "ar": "الشيخ محمد بن صالح العثيمين", "honor": "رحمه الله", "en": "Shaykh Muhammad ibn Salih al-Uthaymin", "pill": "Shaykh Muhammad ibn Salih al-Uthaymin"},
+    {"start": 12.74, "end": 20.47, "ar": "الشيخ صالح اللحيدان", "honor": "رحمه الله", "en": "Shaykh Salih al-Luhaydan", "pill": "Shaykh Salih al-Luhaydan"},
+    {"start": 20.47, "end": 26.56, "ar": "الشيخ صالح الفوزان", "honor": "حفظه الله", "en": "Shaykh Salih al-Fawzan", "pill": "Shaykh Salih al-Fawzan"},
+    {"start": 26.56, "end": 38.56, "ar": "الشيخ عبد العزيز بن باز", "honor": "رحمه الله", "en": "Shaykh Abd al-Aziz ibn Baz", "pill": "Shaykh Abd al-Aziz ibn Baz"},
+    {"start": 38.56, "end": 45.98, "ar": "الشيخ محمد ناصر الدين الألباني", "honor": "رحمه الله", "en": "Shaykh Muhammad Nasir ad-Din al-Albani", "pill": "Shaykh Muhammad Nasir ad-Din al-Albani"},
+    {"start": 45.98, "end": 52.76, "ar": "الشيخ عرفات بن حسن المحمدي", "honor": "حفظه الله", "en": "Shaykh Arafat ibn Hasan al-Muhammadi", "pill": "Shaykh Arafat ibn Hasan al-Muhammadi"},
+    {"start": 52.76, "end": 55.44, "ar": "الشيخ صالح آل الشيخ", "honor": "حفظه الله", "en": "Shaykh Salih Al ash-Shaykh", "pill": "Shaykh Salih Al ash-Shaykh"},
+    {"start": 55.44, "end": 61.44, "ar": "الشيخ عبد الله البخاري", "honor": "حفظه الله", "en": "Shaykh Abdullah al-Bukhari", "pill": "Shaykh Abdullah al-Bukhari"},
+    {"start": 61.44, "end": 72.88, "ar": "الشيخ عبد الحكيم دهاس الجزائري", "honor": "حفظه الله", "en": "Shaykh Abd al-Hakim Dahhas al-Jazairi", "pill": "Shaykh Abd al-Hakim Dahhas al-Jazairi"}
+  ],
+  "segments": [
+    {"id": 1,  "start": 2.27,  "end": 6.82,  "ar": "فَمَنْ أَخْرَجَهَا عَنْ وَقْتِهَا بِلَا عُذْرٍ فَهِيَ مَرْدُودَةٌ عَلَيْهِ", "de": "Wer es ohne Entschuldigung aus seiner Zeit herausschiebt, dem wird es zurückgewiesen,", "scene": "S02 Sofa-Nahaufnahme → S03 Wohnzimmer → S04 Beter am Fenster"},
+    {"id": 2,  "start": 6.82,  "end": 8.30,  "ar": "وَلَوْ صَلَّى أَلْفَ مَرَّةٍ", "de": "auch wenn er es tausendmal betet.", "scene": "S04 Beter mit Geister-Echo"},
+    {"id": 3,  "start": 8.30,  "end": 11.24, "ar": "بَعْضُ الْعُلَمَاءِ يَقُولُ: مَنْ تَرَكَ صَلَاةً وَاحِدَةً عَمْدًا", "de": "Einige Gelehrte sagen: Wer ein einziges Gebet absichtlich unterlässt,", "scene": "S05 Wanduhr"},
+    {"id": 4,  "start": 11.24, "end": 12.74, "ar": "حَتَّى خَرَجَ وَقْتُهَا كَفَرَ", "de": "bis seine Zeit vorbei ist, der hat Kufr begangen.", "scene": "S05 Wanduhr (Zeiger rasen)"},
+    {"id": 5,  "start": 12.74, "end": 15.79, "ar": "فَالَّذِي يَتْرُكُ الصَّلَاةَ وَيَتَشَاغَلُ بِشُغْلٍ", "de": "Wer also das Gebet liegen lässt und sich mit etwas anderem beschäftigt,", "scene": "S06 Mann vor Regenbild"},
+    {"id": 6,  "start": 15.79, "end": 19.47, "ar": "لَوْ مَاتَ فِي تِلْكَ الْحَالِ قَبْلَ أَنْ يُصَلِّيَ", "hideAr": true, "de": "wenn er in diesem Zustand stirbt, bevor er gebetet hat,", "scene": "S07 Wand-Kalligrafie (dunkelblau, Write-on)", "check": true},
+    {"id": 7,  "start": 19.47, "end": 20.47, "ar": "مَاتَ عَلَى غَيْرِ مِلَّةِ الْإِسْلَامِ", "hideAr": true, "de": "stirbt er außerhalb der Religion.", "scene": "S07 Wand-Kalligrafie (rot) → Fenster", "check": true},
+    {"id": 8,  "start": 20.47, "end": 22.45, "ar": "وَلَا يَبْعُدُ أَنَّهُ يَكْفُرُ", "de": "Und es ist nicht abwegig, dass er dadurch Kufr begeht,", "scene": "S08 Flur mit Uhr, Mann geht"},
+    {"id": 9,  "start": 22.45, "end": 24.85, "ar": "إِذَا أَخَّرَ الصَّلَاةَ عَنْ وَقْتِهَا مُتَعَمِّدًا", "de": "wenn er das Gebet absichtlich über seine Zeit hinaus verschiebt.", "scene": "S08 Flur, Kamera folgt von hinten"},
+    {"id": 10, "start": 24.85, "end": 26.56, "ar": "فَالْمَسْأَلَةُ خَطِيرَةٌ جِدًّا", "de": "Die Angelegenheit ist also sehr ernst.", "scene": "S08 Flur, Mann bleibt stehen"},
+    {"id": 11, "start": 26.56, "end": 29.37, "ar": "فَإِذَا كَثِيرٌ مِنَ النَّاسِ الْيَوْمَ يَنَامُوا عَنِ الصُّبْحِ", "de": "Viele Menschen verschlafen heute das Fajr-Gebet,", "scene": "S09 Handy-UI Fajr (schräg, dunkel) → S10 Mann schläft im Bett"},
+    {"id": 12, "start": 29.37, "end": 31.89, "ar": "يَقُومُوا بِالْعَمَلِ وَيُصَلِّي هَدَاهُ اللَّهُ بَعْدَ ذَلِكَ", "de": "stehen zur Arbeit auf und beten erst danach – möge Allah&nbsp;ﷻ ihn rechtleiten.", "scene": "S10 Bett → leeres Bett"},
+    {"id": 13, "start": 31.89, "end": 33.44, "ar": "أَمَّا الْفَرِيضَةُ فِي وَقْتِهَا فَلَا", "de": "Das Pflichtgebet in seiner Zeit aber nicht.", "scene": "S10 leeres Bett, Kissen"},
+    {"id": 14, "start": 33.44, "end": 35.37, "ar": "هَذَا وَالْعِيَاذُ بِاللَّهِ مِنْ أَعْظَمِ الْجَرَائِمِ", "hideAr": true, "de": "Das ist – Zuflucht bei Allah&nbsp;ﷻ – eines der schlimmsten Verbrechen,", "scene": "S11 Bild an der Wand, Text erscheint im Bild", "check": true},
+    {"id": 15, "start": 35.37, "end": 36.81, "ar": "الشَّبِيهَةِ بِأَهْلِ النِّفَاقِ", "hideAr": true, "de": "ähnlich dem Verhalten der Heuchler,", "scene": "S11 rote Schlüsselwörter", "check": true},
+    {"id": 16, "start": 36.81, "end": 38.56, "ar": "وَقِيلَ: إِنَّهُ كُفْرٌ", "hideAr": true, "de": "und manche sagten, es sei Kufr.", "scene": "S11", "check": true},
+    {"id": 17, "start": 38.56, "end": 42.11, "ar": "مَنْ تَعَمَّدَ إِخْرَاجَ صَلَاةٍ عَنْ وَقْتِهَا", "hideAr": true, "de": "Wer absichtlich ein Gebet aus seiner Zeit herausschiebt,", "scene": "S12 Treppenhaus mit 3D-Goldschrift"},
+    {"id": 18, "start": 42.11, "end": 45.98, "ar": "فَهُوَ لَا يَسْتَطِيعُ أَنْ يَقْضِيَهَا أَبَدَ الدَّهْرِ", "hideAr": true, "de": "der kann es niemals nachholen.", "scene": "S12 Kamerafahrt durch die Buchstaben, 'أبد الدهر' dunkel"},
+    {"id": 19, "start": 45.98, "end": 48.78, "ar": "لِلْأَسَفِ هَذَا بَلَاءٌ عَظِيمٌ", "de": "Leider ist das ein großes Unheil:", "scene": "S13 Whip-Pan → Flur mit Gebetszeit-Tafeln"},
+    {"id": 20, "start": 48.78, "end": 52.76, "ar": "أَنْ يَتْرُكَ فَرْضًا مِنَ الْفَرَائِضِ وَوَاجِبًا مِنَ الْوَاجِبَاتِ", "de": "dass er eine der Pflichten und eine der Obliegenheiten unterlässt.", "scene": "S13 Tracking an Tafeln entlang"},
+    {"id": 21, "start": 52.76, "end": 55.44, "ar": "إِذَا سَمِعْتَ الْأَذَانَ لَا تُؤَخِّرْ صَلِّ", "hideAr": true, "de": "Wenn du den Adhan hörst, schieb es nicht auf: bete.", "scene": "S14 dunkler Raum, Handy, Wörter erscheinen über dem Handy"},
+    {"id": 22, "start": 55.44, "end": 59.81, "ar": "كُلُّ صَلَاةٍ لَهَا وَقْتُهَا لَا تَصِحُّ إِلَّا فِيهِ", "de": "Jedes Gebet hat seine Zeit; nur in ihr ist es gültig,", "scene": "S15 Whip → Mann am großen Fenster, Regen, Blütenbaum"},
+    {"id": 23, "start": 59.81, "end": 61.44, "ar": "إِلَّا مِنْ عُذْرٍ شَرْعِيٍّ", "de": "außer mit einer gültigen Entschuldigung nach der Scharia.", "scene": "S15"},
+    {"id": 24, "start": 61.44, "end": 65.68, "ar": "وَالَّذِي سَمِعَ الْأَذَانَ وَلَمْ يَقُمْ لِصَلَاةِ الْفَجْرِ", "de": "Und wer den Adhan hört und nicht zum Fajr-Gebet aufsteht,", "scene": "S16 außen, Nacht, Regen, warm leuchtendes Fenster"},
+    {"id": 25, "start": 65.68, "end": 68.91, "ar": "فَهُوَ أَشَدُّ مِمَّنْ شَرِبَ الْخَمْرَ وَوَقَعَ فِي الزِّنَا", "de": "der ist schlimmer als einer, der Alkohol trinkt, Zina begeht,", "scene": "S16 Licht im Fenster geht aus → S17 Mann von hinten"},
+    {"id": 26, "start": 68.91, "end": 72.88, "ar": "وَأَكَلَ الرِّبَا وَقَامَ بِالْفَوَاحِشِ جَمِيعِهَا", "de": "Zinsen nimmt und alle Schändlichkeiten begeht.", "scene": "S17 Mann im leeren Raum → Fenster"},
+    {"id": 27, "start": 73.38, "end": 77.93, "quran": true, "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ", "de": "Wehe nun den Betenden,", "ref": "AL-MAUN · 107:4", "scene": "S18 Sturmwiese (realistisch)"},
+    {"id": 28, "start": 77.93, "end": 86.20, "quran": true, "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ", "de": "denjenigen, die auf ihre Gebete nicht achten,", "ref": "AL-MAUN · 107:5", "scene": "S18 Sturmwiese"}
+  ]
+}

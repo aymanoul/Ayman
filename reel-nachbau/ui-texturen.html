@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<!--
+  Texturen für Blender (als PNG screenshotten, dann image_mat()/add_plaque()/Handy-Fläche):
+    ui-texturen.html#tafel?name=FAJR&ar=الفجر&zeit=06:35&aktiv=0   -> 420x500  Gebetszeit-Tafel (S13)
+    ui-texturen.html#handy?gebet=Maghrib&zeit=18:04&iqama=18:14   -> 600x1200 Handy-Bildschirm (S01, S09, S14)
+  Farben: Masjid As-Sunnah Navy #212242, Gold #CA9E4E. Gebetszeiten aus Aymans Gebetsplan Ratingen eintragen.
+  Fonts wie overlay.html (node_modules/@fontsource/...).
+-->
+<style>
+@font-face{font-family:Amiri;font-weight:700;src:url(node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2)}
+@font-face{font-family:Mont;font-weight:600;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:transparent;font-family:Mont;color:#fff}
+.tafel{width:420px;height:500px;background:linear-gradient(160deg,#2A2C55,#1B1C38);border-radius:18px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:3px solid rgba(202,158,78,.55)}
+.tafel.aktiv{background:linear-gradient(160deg,#8A1F2C,#5E1420);border-color:#E8C35E}
+.tafel .n{font:800 40px Mont;letter-spacing:.14em}
+.tafel .a{font:700 64px/1.1 Amiri;color:#E8C35E}
+.tafel .z{font:800 104px/1 Mont;letter-spacing:-.02em;margin-top:6px}
+.handy{width:600px;height:1200px;border-radius:64px;background:#0F1024;padding:70px 46px;position:relative;overflow:hidden}
+.handy:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 70% 30%,rgba(202,158,78,.14),transparent 70%)}
+.handy .top{display:flex;align-items:center;gap:16px}
+.handy .top img{width:120px}
+.handy h1{font:800 34px Mont} .handy small{display:block;font:600 20px Mont;color:#9EA0C0;margin-top:4px}
+.handy .card{margin-top:60px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:30px;padding:36px}
+.handy .lbl{font:800 18px Mont;letter-spacing:.2em;color:#CA9E4E}
+.handy .g{font:800 92px/1.05 Mont;margin-top:10px} .handy .now{font:600 26px Mont;color:#B9BBD6}
+.handy .zz{display:flex;justify-content:space-between;margin-top:34px}
+.handy .zz b{display:block;font:800 18px Mont;letter-spacing:.18em;color:#9EA0C0} .handy .zz span{font:800 50px Mont;color:#E8C35E}
+.handy .row{display:flex;justify-content:space-between;margin-top:48px;padding:0 6px}
+.handy .row div{text-align:center;font:800 17px Mont;color:#9EA0C0;letter-spacing:.1em}
+.handy .row div i{display:block;font-style:normal;color:#fff;font-size:26px;margin-top:8px;letter-spacing:0}
+.handy .row .on{color:#FF8C8C} .handy .row .on i{color:#FF5A6A}
+.handy .spende{margin-top:60px;background:rgba(202,158,78,.10);border:1px solid rgba(202,158,78,.35);border-radius:26px;padding:28px 32px}
+.handy .spende b{font:800 16px Mont;letter-spacing:.2em;color:#CA9E4E}.handy .spende h2{font:800 30px Mont;margin-top:8px}
+.handy .bar{height:14px;border-radius:7px;background:rgba(255,255,255,.12);margin-top:22px;overflow:hidden}.handy .bar i{display:block;height:100%;width:38%;background:linear-gradient(90deg,#CA9E4E,#E8C35E)}
+</style></head><body><div id="root"></div>
+<script>
+const [typ,qs]=(location.hash.slice(1)||'tafel').split('?'); const q=new URLSearchParams(qs||'');
+const r=document.getElementById('root');
+if(typ==='tafel'){
+  r.innerHTML=`<div class="tafel ${q.get('aktiv')==='1'?'aktiv':''}"><div class="n">${q.get('name')||'FAJR'}</div>
+  <div class="a">${q.get('ar')||'الفجر'}</div><div class="z">${q.get('zeit')||'06:35'}</div></div>`;
+}else{
+  const g=q.get('gebet')||'Maghrib';
+  const zeiten=[['FAJR','06:35'],['DHUHR','12:41'],['ASR','14:58'],['MAGHRIB','16:31'],['ISHA','18:05']];
+  r.innerHTML=`<div class="handy"><div class="top"><img src="assets/logo-gestapelt-weiss.svg"><div><h1>Masjid As-Sunnah</h1><small>Ratingen · Gebetszeiten</small></div></div>
+  <div class="card"><div class="lbl">NÄCHSTES GEBET</div><div class="g">${g}</div><div class="now">jetzt</div>
+  <div class="zz"><div><b>BEGINN</b><span>${q.get('zeit')||'16:31'}</span></div><div><b>IQAMA</b><span>${q.get('iqama')||'16:41'}</span></div></div></div>
+  <div class="row">${zeiten.map(([n,z])=>`<div class="${n===g.toUpperCase()?'on':''}">${n}<i>${z}</i></div>`).join('')}</div>
+  <div class="spende"><b>SADAQA JARIYA</b><h2>Projekt Moschee Neubau</h2><div class="bar"><i></i></div></div></div>`;
+}
+</script></body></html>
