@@ -211,3 +211,10 @@ Start erst nach Aymans ausdrücklichem „los“.
 
 Medien je Teil: `video_references` = der 30-s-Teil aus `out/neubau_drohne.mp4`; `image_references` = die 4 Bilder aus
 `out/higgsfield/echt/` (nur als Look-Vorlage, siehe Satz im Prompt).
+
+## 29.11. – 3 Hochformat-Bilder 9:16 (Ayman: „top. nur bild 17 nicht hinzufügen“)
+Nano Banana 2.1, 4K, je 3 Credits (42,5 → 33,5). Prompts: out/higgsfield/hochformat_916/PROMPTS_ZUR_FREIGABE.md.
+Jobs: Eingang Abend 2d4312f3-a3b6-4c82-9028-9915e8a5a4c2, Parkplatz f16a417a-f3f2-459d-984e-89e9e9a16e64, Hof Atay 0d71b98f-f2db-4f54-bbaa-8b640ebe3683.
+Medien (24 h): Blender 1/2/3 7c8e128b…, ac62e5d5…, f888808c…; Atay 7dd46bb1…, Gebäck ab6bf5c7…; Audi 08ad161b…, T-Roc ca02f7ab…,
+Mercedes d39c55a9…, Golf R 68088eca…, Wohnwagen 29a02b62…
+Prüfung: Kennzeichen leer; Audi-Logo und „A3“ korrekt; Schriftzug/Logo am T-Roc und Golf R verfälscht; Rücklichter an.
