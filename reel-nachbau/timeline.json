@@ -1,0 +1,1034 @@
+{
+ "_info": "Arbeitsfassung: Vorlage + Korrekturen (siehe notiz) + Wortzeiten faster-whisper large-v3-turbo.",
+ "duration": 88.1,
+ "logoFrom": 0,
+ "hook": {
+  "start": 0.0,
+  "end": 2.27,
+  "xEnd": 2.0,
+  "chip1": "ACHTUNG!",
+  "chip2": "DAS GEBET AUFSCHIEBEN",
+  "chipAr": "احذر",
+  "title": "تؤخّر الصلاة؟",
+  "titleSub": "تأخير الصلاة عن وقتها",
+  "de": "SCHIEBST DU DAS GEBET AUF?",
+  "de2": ""
+ },
+ "speakers": [
+  {
+   "start": 2.27,
+   "end": 12.74,
+   "ar": "الشيخ محمد بن صالح العثيمين",
+   "honor": "رحمه الله",
+   "en": "Shaykh Muhammad ibn Salih al-Uthaymin",
+   "pill": "Shaykh Muhammad ibn Salih al-Uthaymin"
+  },
+  {
+   "start": 12.74,
+   "end": 20.47,
+   "ar": "الشيخ صالح اللحيدان",
+   "honor": "رحمه الله",
+   "en": "Shaykh Salih al-Luhaydan",
+   "pill": "Shaykh Salih al-Luhaydan"
+  },
+  {
+   "start": 20.47,
+   "end": 26.56,
+   "ar": "الشيخ صالح الفوزان",
+   "honor": "حفظه الله",
+   "en": "Shaykh Salih al-Fawzan",
+   "pill": "Shaykh Salih al-Fawzan"
+  },
+  {
+   "start": 26.56,
+   "end": 38.56,
+   "ar": "الشيخ عبد العزيز بن باز",
+   "honor": "رحمه الله",
+   "en": "Shaykh Abd al-Aziz ibn Baz",
+   "pill": "Shaykh Abd al-Aziz ibn Baz"
+  },
+  {
+   "start": 38.56,
+   "end": 45.98,
+   "ar": "الشيخ محمد ناصر الدين الألباني",
+   "honor": "رحمه الله",
+   "en": "Shaykh Muhammad Nasir ad-Din al-Albani",
+   "pill": "Shaykh Muhammad Nasir ad-Din al-Albani"
+  },
+  {
+   "start": 45.98,
+   "end": 52.76,
+   "ar": "الشيخ عرفات بن حسن المحمدي",
+   "honor": "حفظه الله",
+   "en": "Shaykh Arafat ibn Hasan al-Muhammadi",
+   "pill": "Shaykh Arafat ibn Hasan al-Muhammadi"
+  },
+  {
+   "start": 52.76,
+   "end": 55.44,
+   "ar": "الشيخ صالح آل الشيخ",
+   "honor": "حفظه الله",
+   "en": "Shaykh Salih Al ash-Shaykh",
+   "pill": "Shaykh Salih Al ash-Shaykh"
+  },
+  {
+   "start": 55.44,
+   "end": 61.44,
+   "ar": "الشيخ عبد الله البخاري",
+   "honor": "حفظه الله",
+   "en": "Shaykh Abdullah al-Bukhari",
+   "pill": "Shaykh Abdullah al-Bukhari"
+  },
+  {
+   "start": 61.44,
+   "end": 72.88,
+   "ar": "الشيخ عبد الحكيم دهاس الجزائري",
+   "honor": "حفظه الله",
+   "en": "Shaykh Abd al-Hakim Dahhas al-Jazairi",
+   "pill": "Shaykh Abd al-Hakim Dahhas al-Jazairi"
+  }
+ ],
+ "segments": [
+  {
+   "id": 1,
+   "start": 2.27,
+   "end": 6.82,
+   "ar": "فَمَنْ أَخْرَجَهَا عَنْ وَقْتِهَا بِلَا عُذْرٍ فَهِيَ مَرْدُودَةٌ عَلَيْهِ",
+   "de": "Wer es ohne Entschuldigung aus seiner Zeit herausschiebt, dem wird es zurückgewiesen,",
+   "scene": "S02 Sofa-Nahaufnahme → S03 Wohnzimmer → S04 Beter am Fenster",
+   "words": [
+    {
+     "w": "فَمَنْ",
+     "t": 2.28
+    },
+    {
+     "w": "أَخْرَجَهَا",
+     "t": 3.04
+    },
+    {
+     "w": "عَنْ",
+     "t": 3.7
+    },
+    {
+     "w": "وَقْتِهَا",
+     "t": 3.94
+    },
+    {
+     "w": "بِلَا",
+     "t": 4.46
+    },
+    {
+     "w": "عُذْرٍ",
+     "t": 4.74
+    },
+    {
+     "w": "فَهِيَ",
+     "t": 5.1
+    },
+    {
+     "w": "مَرْدُودَةٌ",
+     "t": 6.0
+    },
+    {
+     "w": "عَلَيْهِ",
+     "t": 6.54
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 6.82,
+   "end": 8.3,
+   "ar": "وَلَوْ صَلَّى أَلْفَ مَرَّةٍ",
+   "de": "auch wenn er es tausendmal betet.",
+   "scene": "S04 Beter mit Geister-Echo",
+   "words": [
+    {
+     "w": "وَلَوْ",
+     "t": 6.92
+    },
+    {
+     "w": "صَلَّى",
+     "t": 7.3
+    },
+    {
+     "w": "أَلْفَ",
+     "t": 7.68
+    },
+    {
+     "w": "مَرَّةٍ",
+     "t": 7.92
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 8.3,
+   "end": 11.24,
+   "ar": "بَعْضُ الْعُلَمَاءِ يَقُولُ: مَنْ تَرَكَ صَلَاةً وَاحِدَةً عَمْدًا",
+   "de": "Einige Gelehrte sagen: Wer ein einziges Gebet absichtlich unterlässt,",
+   "scene": "S05 Wanduhr",
+   "words": [
+    {
+     "w": "بَعْضُ",
+     "t": 8.3
+    },
+    {
+     "w": "الْعُلَمَاءِ",
+     "t": 8.58
+    },
+    {
+     "w": "يَقُولُ",
+     "t": 8.82
+    },
+    {
+     "w": "مَنْ",
+     "t": 9.28
+    },
+    {
+     "w": "تَرَكَ",
+     "t": 9.48
+    },
+    {
+     "w": "صَلَاةً",
+     "t": 9.84
+    },
+    {
+     "w": "وَاحِدَةً",
+     "t": 10.28
+    },
+    {
+     "w": "عَمْدًا",
+     "t": 10.96
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 11.24,
+   "end": 12.74,
+   "ar": "حَتَّى خَرَجَ وَقْتُهَا كَفَرَ",
+   "de": "bis seine Zeit vorbei ist, der hat Kufr begangen.",
+   "scene": "S05 Wanduhr (Zeiger rasen)",
+   "words": [
+    {
+     "w": "حَتَّى",
+     "t": 11.24
+    },
+    {
+     "w": "خَرَجَ",
+     "t": 11.56
+    },
+    {
+     "w": "وَقْتُهَا",
+     "t": 11.84
+    },
+    {
+     "w": "كَفَرَ",
+     "t": 12.28
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 12.74,
+   "end": 15.79,
+   "ar": "فَالَّذِي يَتْرُكُ الصَّلَاةَ وَيَتَشَاغَلُ بِشُغْلٍ",
+   "de": "Wer also das Gebet liegen lässt und sich mit etwas anderem beschäftigt,",
+   "scene": "S06 Mann vor Regenbild",
+   "words": [
+    {
+     "w": "فَالَّذِي",
+     "t": 12.74
+    },
+    {
+     "w": "يَتْرُكُ",
+     "t": 13.22
+    },
+    {
+     "w": "الصَّلَاةَ",
+     "t": 13.84
+    },
+    {
+     "w": "وَيَتَشَاغَلُ",
+     "t": 14.36
+    },
+    {
+     "w": "بِشُغْلٍ",
+     "t": 15.42
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 15.79,
+   "end": 19.47,
+   "ar": "لَوْ مَاتَ فِي تِلْكَ الْحَالِ قَبْلَ أَنْ يُصَلِّيَ",
+   "hideAr": true,
+   "de": "Wenn er in diesem Zustand stirbt, bevor er gebetet hat,",
+   "scene": "S07 Wand-Kalligrafie (dunkelblau, Write-on)",
+   "check": true,
+   "words": [
+    {
+     "w": "لَوْ",
+     "t": 15.79
+    },
+    {
+     "w": "مَاتَ",
+     "t": 16.02
+    },
+    {
+     "w": "فِي",
+     "t": 16.4
+    },
+    {
+     "w": "تِلْكَ",
+     "t": 17.28
+    },
+    {
+     "w": "الْحَالِ",
+     "t": 17.6
+    },
+    {
+     "w": "قَبْلَ",
+     "t": 18.12
+    },
+    {
+     "w": "أَنْ",
+     "t": 18.88
+    },
+    {
+     "w": "يُصَلِّيَ",
+     "t": 19.02
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 19.47,
+   "end": 20.47,
+   "ar": "لَمَاتَ عَلَى غَيْرِ الْمِلَّةِ",
+   "hideAr": true,
+   "de": "dann stirbt er nicht auf der Religion.",
+   "scene": "S07 Wand-Kalligrafie (rot) → Fenster",
+   "check": true,
+   "notiz": "Bild + Ton: „لمات على غير الملة“ (Vorlage hatte „مات على غير ملة الإسلام“)",
+   "words": [
+    {
+     "w": "لَمَاتَ",
+     "t": 19.47
+    },
+    {
+     "w": "عَلَى",
+     "t": 19.76
+    },
+    {
+     "w": "غَيْرِ",
+     "t": 19.88
+    },
+    {
+     "w": "الْمِلَّةِ",
+     "t": 20.1
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 20.47,
+   "end": 21.88,
+   "ar": "وَلَا يَبْعُدُ أَنَّهُ يَكْفُرُ",
+   "de": "Und es ist nicht abwegig, dass er dadurch Kufr begeht,",
+   "scene": "S08 Flur mit Uhr, Mann geht",
+   "words": [
+    {
+     "w": "وَلَا",
+     "t": 20.47
+    },
+    {
+     "w": "يَبْعُدُ",
+     "t": 20.78
+    },
+    {
+     "w": "أَنَّهُ",
+     "t": 21.16
+    },
+    {
+     "w": "يَكْفُرُ",
+     "t": 21.48
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 21.88,
+   "end": 24.85,
+   "ar": "إِذَا أَخَّرَ الصَّلَاةَ عَنْ وَقْتِهَا مُتَعَمِّدًا",
+   "de": "wenn er das Gebet absichtlich über seine Zeit hinaus verschiebt.",
+   "scene": "S08 Flur, Kamera folgt von hinten",
+   "words": [
+    {
+     "w": "إِذَا",
+     "t": 21.88
+    },
+    {
+     "w": "أَخَّرَ",
+     "t": 22.18
+    },
+    {
+     "w": "الصَّلَاةَ",
+     "t": 22.82
+    },
+    {
+     "w": "عَنْ",
+     "t": 23.36
+    },
+    {
+     "w": "وَقْتِهَا",
+     "t": 23.56
+    },
+    {
+     "w": "مُتَعَمِّدًا",
+     "t": 24.02
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 24.85,
+   "end": 26.56,
+   "ar": "فَالْمَسْأَلَةُ خَطِيرَةٌ جِدًّا",
+   "de": "Die Angelegenheit ist also sehr ernst.",
+   "scene": "S08 Flur, Mann bleibt stehen",
+   "words": [
+    {
+     "w": "فَالْمَسْأَلَةُ",
+     "t": 24.85
+    },
+    {
+     "w": "خَطِيرَةٌ",
+     "t": 25.56
+    },
+    {
+     "w": "جِدًّا",
+     "t": 26.08
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 26.56,
+   "end": 29.37,
+   "ar": "فَإِذَا كَثِيرٌ مِنَ النَّاسِ الْيَوْمَ يَنَامُوا عَنِ الصُّبْحِ",
+   "de": "Viele Menschen verschlafen heute das Fajr-Gebet,",
+   "scene": "S09 Handy-UI Fajr (schräg, dunkel) → S10 Mann schläft im Bett",
+   "words": [
+    {
+     "w": "فَإِذَا",
+     "t": 26.56
+    },
+    {
+     "w": "كَثِيرٌ",
+     "t": 27.36
+    },
+    {
+     "w": "مِنَ",
+     "t": 27.68
+    },
+    {
+     "w": "النَّاسِ",
+     "t": 27.78
+    },
+    {
+     "w": "الْيَوْمَ",
+     "t": 27.96
+    },
+    {
+     "w": "يَنَامُوا",
+     "t": 28.32
+    },
+    {
+     "w": "عَنِ",
+     "t": 28.84
+    },
+    {
+     "w": "الصُّبْحِ",
+     "t": 28.98
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "start": 29.37,
+   "end": 31.89,
+   "ar": "يَقُومُوا بِالْعَمَلِ وَيُصَلِّي هَدَاهُ اللَّهُ بَعْدَ ذَلِكَ",
+   "de": "stehen zur Arbeit auf und beten erst danach – möge Allah&nbsp;ﷻ ihn rechtleiten.",
+   "scene": "S10 Bett → leeres Bett",
+   "words": [
+    {
+     "w": "يَقُومُوا",
+     "t": 29.37
+    },
+    {
+     "w": "بِالْعَمَلِ",
+     "t": 29.78
+    },
+    {
+     "w": "وَيُصَلِّي",
+     "t": 30.28
+    },
+    {
+     "w": "هَدَاهُ",
+     "t": 30.94
+    },
+    {
+     "w": "اللَّهُ",
+     "t": 31.28
+    },
+    {
+     "w": "بَعْدَ",
+     "t": 31.44
+    },
+    {
+     "w": "ذَلِكَ",
+     "t": 31.79
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "start": 31.89,
+   "end": 33.44,
+   "ar": "أَمَّا الْفَرِيضَةُ فِي وَقْتِهَا فَلَا",
+   "de": "Das Pflichtgebet in seiner Zeit aber nicht.",
+   "scene": "S10 leeres Bett, Kissen",
+   "words": [
+    {
+     "w": "أَمَّا",
+     "t": 31.89
+    },
+    {
+     "w": "الْفَرِيضَةُ",
+     "t": 32.34
+    },
+    {
+     "w": "فِي",
+     "t": 32.78
+    },
+    {
+     "w": "وَقْتِهَا",
+     "t": 32.84
+    },
+    {
+     "w": "فَلَا",
+     "t": 33.14
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "start": 33.44,
+   "end": 35.37,
+   "ar": "هَذَا وَالْعِيَاذُ بِاللَّهِ مِنْ أَعْظَمِ الْجَرَائِمِ",
+   "hideAr": true,
+   "de": "Das ist – Zuflucht bei Allah&nbsp;ﷻ – eines der schlimmsten Verbrechen,",
+   "scene": "S11 Bild an der Wand, Text erscheint im Bild",
+   "check": true,
+   "words": [
+    {
+     "w": "هَذَا",
+     "t": 33.44
+    },
+    {
+     "w": "وَالْعِيَاذُ",
+     "t": 33.8
+    },
+    {
+     "w": "بِاللَّهِ",
+     "t": 34.16
+    },
+    {
+     "w": "مِنْ",
+     "t": 34.46
+    },
+    {
+     "w": "أَعْظَمِ",
+     "t": 34.62
+    },
+    {
+     "w": "الْجَرَائِمِ",
+     "t": 34.86
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "start": 35.37,
+   "end": 36.81,
+   "ar": "الشَّبِيهَةِ بِأَهْلِ النِّفَاقِ",
+   "hideAr": true,
+   "de": "ähnlich dem Verhalten der Heuchler,",
+   "scene": "S11 rote Schlüsselwörter",
+   "check": true,
+   "notiz": "Bild zeigt „الشبيهة بأهل النفاق“, Ton klingt wie „من مشابهة أهل النفاق“ – bitte abhören",
+   "words": [
+    {
+     "w": "الشَّبِيهَةِ",
+     "t": 35.37
+    },
+    {
+     "w": "بِأَهْلِ",
+     "t": 35.64
+    },
+    {
+     "w": "النِّفَاقِ",
+     "t": 36.36
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "start": 36.81,
+   "end": 38.56,
+   "ar": "وَقَدْ ذَهَبَ بَعْضُهُمْ إِلَى تَكْفِيرِهِ",
+   "hideAr": true,
+   "de": "und manche Gelehrte haben ihn sogar für ungläubig erklärt.",
+   "scene": "S11",
+   "check": true,
+   "notiz": "Bild: „وقد ذهب …“, Ton: „وقد ذهب بعضهم إلى تكفيره“ – Vorlage hatte „وقيل: إنه كفر“; bitte abhören",
+   "words": [
+    {
+     "w": "وَقَدْ",
+     "t": 36.84
+    },
+    {
+     "w": "ذَهَبَ",
+     "t": 37.24
+    },
+    {
+     "w": "بَعْضُهُمْ",
+     "t": 37.64
+    },
+    {
+     "w": "إِلَى",
+     "t": 37.94
+    },
+    {
+     "w": "تَكْفِيرِهِ",
+     "t": 38.04
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "start": 38.56,
+   "end": 42.11,
+   "ar": "مَنْ تَعَمَّدَ إِخْرَاجَ صَلَاةٍ مَا عَنْ وَقْتِهَا",
+   "hideAr": true,
+   "de": "Wer absichtlich ein Gebet aus seiner Zeit herausschiebt,",
+   "scene": "S12 Treppenhaus mit 3D-Goldschrift",
+   "notiz": "Bild zeigt „صلاة ما عن وقتها“",
+   "words": [
+    {
+     "w": "مَنْ",
+     "t": 38.56
+    },
+    {
+     "w": "تَعَمَّدَ",
+     "t": 38.78
+    },
+    {
+     "w": "إِخْرَاجَ",
+     "t": 39.48
+    },
+    {
+     "w": "صَلَاةٍ",
+     "t": 40.2
+    },
+    {
+     "w": "مَا",
+     "t": 40.98
+    },
+    {
+     "w": "عَنْ",
+     "t": 41.28
+    },
+    {
+     "w": "وَقْتِهَا",
+     "t": 41.52
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "start": 42.11,
+   "end": 45.98,
+   "ar": "فَهُوَ لَا يَسْتَطِيعُ أَنْ يَقْضِيَهَا أَبَدَ الدَّهْرِ",
+   "hideAr": true,
+   "de": "der kann es niemals nachholen.",
+   "scene": "S12 Kamerafahrt durch die Buchstaben, 'أبد الدهر' dunkel",
+   "words": [
+    {
+     "w": "فَهُوَ",
+     "t": 42.14
+    },
+    {
+     "w": "لَا",
+     "t": 43.22
+    },
+    {
+     "w": "يَسْتَطِيعُ",
+     "t": 43.4
+    },
+    {
+     "w": "أَنْ",
+     "t": 44.14
+    },
+    {
+     "w": "يَقْضِيَهَا",
+     "t": 44.32
+    },
+    {
+     "w": "أَبَدَ",
+     "t": 45.04
+    },
+    {
+     "w": "الدَّهْرِ",
+     "t": 45.56
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "start": 45.98,
+   "end": 48.78,
+   "ar": "لِلْأَسَفِ هَذَا بَلَاءٌ عَظِيمٌ",
+   "de": "Leider ist das ein großes Unheil:",
+   "scene": "S13 Whip-Pan → Flur mit Gebetszeit-Tafeln",
+   "words": [
+    {
+     "w": "لِلْأَسَفِ",
+     "t": 46.0
+    },
+    {
+     "w": "هَذَا",
+     "t": 47.18
+    },
+    {
+     "w": "بَلَاءٌ",
+     "t": 47.64
+    },
+    {
+     "w": "عَظِيمٌ",
+     "t": 48.24
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 48.78,
+   "end": 52.76,
+   "ar": "أَنْ يَتْرُكَ فَرْضًا مِنَ الْفَرَائِضِ وَوَاجِبًا مِنَ الْوَاجِبَاتِ",
+   "de": "dass er eine der Pflichten und eine der Obliegenheiten unterlässt.",
+   "scene": "S13 Tracking an Tafeln entlang",
+   "words": [
+    {
+     "w": "أَنْ",
+     "t": 48.78
+    },
+    {
+     "w": "يَتْرُكَ",
+     "t": 49.54
+    },
+    {
+     "w": "فَرْضًا",
+     "t": 50.28
+    },
+    {
+     "w": "مِنَ",
+     "t": 50.74
+    },
+    {
+     "w": "الْفَرَائِضِ",
+     "t": 50.88
+    },
+    {
+     "w": "وَوَاجِبًا",
+     "t": 51.44
+    },
+    {
+     "w": "مِنَ",
+     "t": 52.0
+    },
+    {
+     "w": "الْوَاجِبَاتِ",
+     "t": 52.12
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "start": 52.76,
+   "end": 55.44,
+   "ar": "إِذَا سَمِعْتَ الْأَذَانَ لَا تُؤَخِّرْ صَلِّ",
+   "hideAr": true,
+   "de": "Wenn du den Adhan hörst, schieb es nicht auf: bete.",
+   "scene": "S14 dunkler Raum, Handy, Wörter erscheinen über dem Handy",
+   "words": [
+    {
+     "w": "إِذَا",
+     "t": 52.82
+    },
+    {
+     "w": "سَمِعْتَ",
+     "t": 53.22
+    },
+    {
+     "w": "الْأَذَانَ",
+     "t": 53.66
+    },
+    {
+     "w": "لَا",
+     "t": 54.16
+    },
+    {
+     "w": "تُؤَخِّرْ",
+     "t": 54.52
+    },
+    {
+     "w": "صَلِّ",
+     "t": 55.04
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "start": 55.44,
+   "end": 59.81,
+   "ar": "كُلُّ صَلَاةٍ لَهَا وَقْتُهَا لَا تَصِحُّ إِلَّا فِيهِ",
+   "de": "Jedes Gebet hat seine Zeit; nur in ihr ist es gültig,",
+   "scene": "S15 Whip → Mann am großen Fenster, Regen, Blütenbaum",
+   "words": [
+    {
+     "w": "كُلُّ",
+     "t": 55.48
+    },
+    {
+     "w": "صَلَاةٍ",
+     "t": 56.22
+    },
+    {
+     "w": "لَهَا",
+     "t": 56.8
+    },
+    {
+     "w": "وَقْتُهَا",
+     "t": 57.14
+    },
+    {
+     "w": "لَا",
+     "t": 57.76
+    },
+    {
+     "w": "تَصِحُّ",
+     "t": 58.34
+    },
+    {
+     "w": "إِلَّا",
+     "t": 58.98
+    },
+    {
+     "w": "فِيهِ",
+     "t": 59.4
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "start": 59.81,
+   "end": 61.44,
+   "ar": "إِلَّا مِنْ عُذْرٍ شَرْعِيٍّ",
+   "de": "außer mit einer gültigen Entschuldigung nach der Scharia.",
+   "scene": "S15",
+   "words": [
+    {
+     "w": "إِلَّا",
+     "t": 59.88
+    },
+    {
+     "w": "مِنْ",
+     "t": 60.4
+    },
+    {
+     "w": "عُذْرٍ",
+     "t": 60.6
+    },
+    {
+     "w": "شَرْعِيٍّ",
+     "t": 60.9
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "start": 61.44,
+   "end": 65.68,
+   "ar": "وَالَّذِي سَمِعَ الْأَذَانَ وَلَمْ يَقُمْ لِصَلَاةِ الْفَجْرِ",
+   "de": "Und wer den Adhan hört und nicht zum Fajr-Gebet aufsteht,",
+   "scene": "S16 außen, Nacht, Regen, warm leuchtendes Fenster",
+   "words": [
+    {
+     "w": "وَالَّذِي",
+     "t": 61.44
+    },
+    {
+     "w": "سَمِعَ",
+     "t": 61.84
+    },
+    {
+     "w": "الْأَذَانَ",
+     "t": 62.26
+    },
+    {
+     "w": "وَلَمْ",
+     "t": 63.36
+    },
+    {
+     "w": "يَقُمْ",
+     "t": 63.96
+    },
+    {
+     "w": "لِصَلَاةِ",
+     "t": 64.66
+    },
+    {
+     "w": "الْفَجْرِ",
+     "t": 65.16
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "start": 65.68,
+   "end": 68.91,
+   "ar": "فَهُوَ أَشَدُّ مِمَّنْ شَرِبَ الْخَمْرَ وَوَقَعَ فِي الزِّنَا",
+   "de": "der ist schlimmer als einer, der Alkohol trinkt, Zina begeht,",
+   "scene": "S16 Licht im Fenster geht aus → S17 Mann von hinten",
+   "words": [
+    {
+     "w": "فَهُوَ",
+     "t": 65.68
+    },
+    {
+     "w": "أَشَدُّ",
+     "t": 66.06
+    },
+    {
+     "w": "مِمَّنْ",
+     "t": 66.5
+    },
+    {
+     "w": "شَرِبَ",
+     "t": 66.84
+    },
+    {
+     "w": "الْخَمْرَ",
+     "t": 67.24
+    },
+    {
+     "w": "وَوَقَعَ",
+     "t": 67.7
+    },
+    {
+     "w": "فِي",
+     "t": 68.26
+    },
+    {
+     "w": "الزِّنَا",
+     "t": 68.44
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "start": 68.91,
+   "end": 72.88,
+   "ar": "وَأَكَلَ الرِّبَا وَقَامَ بِالْفَوَاحِشِ جَمِيعِهَا",
+   "de": "Zinsen nimmt und alle Schändlichkeiten begeht.",
+   "scene": "S17 Mann im leeren Raum → Fenster",
+   "words": [
+    {
+     "w": "وَأَكَلَ",
+     "t": 68.91
+    },
+    {
+     "w": "الرِّبَا",
+     "t": 69.5
+    },
+    {
+     "w": "وَقَامَ",
+     "t": 70.0
+    },
+    {
+     "w": "بِالْفَوَاحِشِ",
+     "t": 70.58
+    },
+    {
+     "w": "جَمِيعِهَا",
+     "t": 71.4
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "start": 73.38,
+   "end": 77.93,
+   "quran": true,
+   "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+   "de": "Wehe nun den Betenden,",
+   "ref": "AL-MAUN · 107:4",
+   "scene": "S18 Sturmwiese (realistisch)",
+   "words": [
+    {
+     "w": "فَوَيْلٌ",
+     "t": 74.05
+    },
+    {
+     "w": "لِّلْمُصَلِّينَ",
+     "t": 74.72
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "start": 77.93,
+   "end": 86.2,
+   "quran": true,
+   "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+   "de": "denjenigen, die auf ihre Gebete nicht achten,",
+   "ref": "AL-MAUN · 107:5",
+   "scene": "S18 Sturmwiese",
+   "words": [
+    {
+     "w": "ٱلَّذِينَ",
+     "t": 77.94
+    },
+    {
+     "w": "هُمْ",
+     "t": 79.84
+    },
+    {
+     "w": "عَن",
+     "t": 80.4
+    },
+    {
+     "w": "صَلَاتِهِمْ",
+     "t": 80.86
+    },
+    {
+     "w": "سَاهُونَ",
+     "t": 83.0
+    }
+   ]
+  }
+ ]
+}
