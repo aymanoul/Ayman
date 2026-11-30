@@ -1,4 +1,4 @@
-# Bau-Roadmap – 6 Higgsfield-Bilder: Prompts zur Freigabe (noch NICHTS hochgeladen, nichts generiert)
+# Bau-Roadmap – 6 Higgsfield-Bilder (Ayman 30.11.: „11 12 15 weg. 15 austauschen mit einem sauberen Bild vom Hof und dann absenden“)
 
 Modell: Nano Banana 2.1, 4K, 3:2, thinking high – je 3 Credits, zusammen **18 Credits** (Guthaben 33,5 → 15,5).
 Nummern = Bilder in `UEBERSICHT_upload.jpg`. Bild 3 ist neu: ohne Pflanzen und ohne die 2 runden Lampen.
@@ -7,10 +7,10 @@ Nummern = Bilder in `UEBERSICHT_upload.jpg`. Bild 3 ist neu: ohne Pflanzen und o
 |---|---|
 | 1 Aushub | 1, 8, 9, 10 |
 | 2 Keller & Bodenplatte | 2, 10, 8 |
-| 3 Erdgeschoss Männer | 3, 11, 7 (dein Teppich), 8 |
-| 4 1. Etage Frauen | 4, 12, 7 (dein Teppich), 8 |
+| 3 Erdgeschoss Männer | 3, 7 (dein Teppich), 8 |
+| 4 1. Etage Frauen | 4, 7 (dein Teppich), 8 |
 | 5 Decke & PV-Dach | 5, 13, 14, 8 |
-| 6 Fertigstellung | 6, 13, 15, 16, 17, 18 (Wohnwagen), 19 Audi, 20 T-Roc, 21 Mercedes, 22 Golf R |
+| 6 Fertigstellung | 6, 13, Hof von oben sauber (alle_einzeln/26_44s_hof_von_oben.jpg statt 15), 16, 17, 18 (Wohnwagen), 19 Audi, 20 T-Roc, 21 Mercedes, 22 Golf R |
 
 ## Gleicher Grundtext in allen 6 Prompts
 > Goal: an unedited aerial photograph from a real high-end drone camera (large sensor, natural colours, fine detail) – it must look
@@ -37,12 +37,12 @@ Nummern = Bilder in `UEBERSICHT_upload.jpg`. Bild 3 ist neu: ohne Pflanzen und o
 2. **Keller & Bodenplatte:** The basement shell in real fresh grey concrete: the floor slab, the outer walls, the columns and
    beams, a concrete stair – open from above, exactly like image 2 (real photo). Fresh, clean, no rubble.
 3. **Erdgeschoss Männer:** The ground floor is built but still has no ceiling, so you look down into the men's prayer hall: the
-   floor is covered wall to wall with the red prayer carpet exactly like image 3 (real photo): deep red velvet pile with straight
+   floor is covered wall to wall with the red prayer carpet exactly like image 2 (real photo): deep red velvet pile with straight
    light beige row stripes – perfectly clean, straight and even, no stains, no folds, no extra pattern. Around it the black-framed
    glass façade and the two light limestone portals with round arches. The prayer hall is completely empty – no plants, no lamps,
    no furniture except what is in image 1.
 4. **1. Etage Frauen:** The first floor (women's floor) is built on top, still without roof, so you look down onto its floor:
-   the same clean red prayer carpet with light beige row stripes as in image 3. Below it the finished ground floor with the
+   the same clean red prayer carpet with light beige row stripes as in image 2 (real photo). Below it the finished ground floor with the
    black-framed glass façade and the limestone portals.
 5. **Decke & PV-Dach:** The roof is closed: a lush real extensive green roof (dense sedum carpets in several shades of green,
    short grasses) with exactly the rows of tilted dark-blue solar panels with thin silver frames shown in image 1, behind a light

@@ -1,0 +1,53 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Bebas;src:url(node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Mont;font-weight:600;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Mont;font-weight:700;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:FA;font-weight:900;src:url(node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2)}
+@font-face{font-family:FAB;src:url(node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2)}
+:root{--navy:#212242;--gold:#CA9E4E;--goldh:#E2C27F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;height:1218px;overflow:hidden;font-family:Mont;color:#fff;
+ background:linear-gradient(160deg,#25274f 0%,#212242 55%,#191a36 100%);position:relative}
+.wz{position:absolute;right:-140px;top:120px;width:900px;opacity:.05}
+header{position:absolute;left:44px;right:44px;top:30px;height:96px;display:flex;align-items:center;justify-content:space-between}
+header .logo{height:92px}
+.titel{position:absolute;left:50%;top:26px;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.titel .t1{font-family:Bebas;font-size:78px;letter-spacing:.02em;transform:skewX(-10deg);display:inline-block;line-height:1;
+ background:linear-gradient(180deg,#F4E2B4,#D9B26A 50%,#B08640);-webkit-background-clip:text;background-clip:text;color:transparent}
+.titel .t2{font-family:Mont;font-weight:800;font-size:22px;letter-spacing:.32em;margin-top:6px;color:#fff}
+.social{display:flex;align-items:center;gap:10px}
+.social .ic{width:46px;height:46px;border-radius:10px;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;font-family:FAB;font-size:26px}
+.social span{font-weight:700;font-size:26px;margin-left:6px}
+.goldlinie{position:absolute;left:44px;right:44px;top:148px;height:3px;background:linear-gradient(90deg,transparent,#CA9E4E 15%,#CA9E4E 85%,transparent)}
+.grid{position:absolute;left:44px;right:44px;top:176px;display:grid;grid-template-columns:repeat(3,1fr);column-gap:30px;row-gap:30px}
+.karte{border-radius:22px;padding:6px;background:linear-gradient(180deg,#D2A95A,#CA9E4E 55%,#BE9344);
+ box-shadow:0 0 50px rgba(80,105,230,.28),0 14px 30px rgba(0,0,0,.35)}
+.innen{border-radius:17px;overflow:hidden;background:var(--navy)}
+.innen img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.lab{display:flex;align-items:center;gap:14px;height:62px;padding:0 18px;background:linear-gradient(180deg,#25274f,#191a36)}
+.nr{font-family:Bebas;font-size:50px;line-height:1;color:var(--gold);transform:skewX(-10deg);min-width:30px;text-align:center}
+.trenner{width:2px;height:32px;background:var(--gold);opacity:.7}
+.txt{font-weight:800;font-size:22px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.txt em{font-style:normal;color:var(--goldh);font-weight:700;letter-spacing:.06em}
+footer{position:absolute;left:0;right:0;bottom:0;height:64px;background:#0F1024;border-top:3px solid var(--gold);
+ display:flex;align-items:center;justify-content:center;gap:46px;font-weight:600;font-size:22px}
+footer i{font-family:FA;font-style:normal;color:var(--gold);margin-right:10px;font-weight:900}
+footer b{font-family:FAB;font-weight:400;color:var(--gold);margin-right:10px}
+</style></head><body>
+<img class="wz" src="assets/kalligrafie-weiss.svg">
+<header><img class="logo" src="assets/logo-horizontal-weiss.svg">
+ <div class="social"><div class="ic">&#xf16d;</div><div class="ic">&#xe07b;</div><div class="ic">&#xf167;</div><span>@sunnahmoschee</span></div></header>
+<div class="titel"><div class="t1">BAU-ROADMAP</div><div class="t2">MASJID AS-SUNNAH RATINGEN</div></div>
+<div class="goldlinie"></div>
+<div class="grid">
+ <div class="karte"><div class="innen"><img src="B1"><div class="lab"><div class="nr">1</div><div class="trenner"></div><div class="txt">Aushub Keller</div></div></div></div>
+ <div class="karte"><div class="innen"><img src="B2"><div class="lab"><div class="nr">2</div><div class="trenner"></div><div class="txt">Keller &amp; Bodenplatte</div></div></div></div>
+ <div class="karte"><div class="innen"><img src="B3"><div class="lab"><div class="nr">3</div><div class="trenner"></div><div class="txt">Erdgeschoss Männer <em>· 5–6 m</em></div></div></div></div>
+ <div class="karte"><div class="innen"><img src="B4"><div class="lab"><div class="nr">4</div><div class="trenner"></div><div class="txt">1. Etage Frauen <em>· 2,5–3 m</em></div></div></div></div>
+ <div class="karte"><div class="innen"><img src="B5"><div class="lab"><div class="nr">5</div><div class="trenner"></div><div class="txt">Decke &amp; PV-Dach</div></div></div></div>
+ <div class="karte"><div class="innen"><img src="B6"><div class="lab"><div class="nr">6</div><div class="trenner"></div><div class="txt">Fertigstellung</div></div></div></div>
+</div>
+<footer><div><i>&#xf0ac;</i>www.masjid-sunnah.de</div><div><b>&#xf232;</b>+49 163 6831832</div><div><i>&#xf3c5;</i>Am Westbahnhof 31, 40878 Ratingen</div></footer>
+</body></html>

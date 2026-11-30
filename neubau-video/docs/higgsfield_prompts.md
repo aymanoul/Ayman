@@ -218,3 +218,9 @@ Jobs: Eingang Abend 2d4312f3-a3b6-4c82-9028-9915e8a5a4c2, Parkplatz f16a417a-f3f
 Medien (24 h): Blender 1/2/3 7c8e128b…, ac62e5d5…, f888808c…; Atay 7dd46bb1…, Gebäck ab6bf5c7…; Audi 08ad161b…, T-Roc ca02f7ab…,
 Mercedes d39c55a9…, Golf R 68088eca…, Wohnwagen 29a02b62…
 Prüfung: Kennzeichen leer; Audi-Logo und „A3“ korrekt; Schriftzug/Logo am T-Roc und Golf R verfälscht; Rücklichter an.
+
+## 30.11. – Bau-Roadmap, 6 Bilder 3:2 4K (Ayman: „11 12 15 weg … dann absenden“), 18 Credits
+Jobs: 1 Aushub c8141c82-25a9-4014-b8e0-7d38ddf183ee (Perspektive falsch: senkrecht von oben), 2 Keller a915789b-58c9-4eb3-b08f-e43b1c2a9763
+(Ausschnitt näher/anders), 3 EG c4a157bf-d35a-4404-8389-1ae8037d7b7f, 4 OG 7155b418-0b32-4383-afc8-5935f5cd6fdd,
+5 Dach 0d79e179-209a-42bc-81c2-652660dd64e9, 6 Fertig 1571c136-b1e4-453c-a643-beb200698166.
+Zusammensetzen: out/higgsfield/roadmap/zusammensetzen/ (roadmap.html + render.js, Design-System @sunnahmoschee, Fonts per npm).
