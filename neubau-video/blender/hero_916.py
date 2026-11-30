@@ -17,13 +17,22 @@ bpy.ops.wm.open_mainfile(filepath='blender/neubau.blend')
 sc = bpy.context.scene
 for m in list(sc.timeline_markers):
     sc.timeline_markers.remove(m)
-sc.frame_set(int(67.3 * 30))
+sc.frame_set(int(os.environ.get('HERO_FRAME', int(67.3 * 30))))   # Bau-Roadmap: Bild der jeweiligen Bauphase
 if HOF_OFFEN and 'Hofdach_Schienen' in bpy.data.objects:
     sch = bpy.data.objects['Hofdach_Schienen']
     if sch.animation_data: sch.animation_data_clear()
     sch['offen'] = 1.0; sch.update_tag()
 
 def lin(h):
+    h = h.lstrip('#'); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    return tuple(x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c) + (1.0,)
+
+if os.environ.get('HERO_ERDE') == '1' and 'Grube_Boden' in bpy.data.objects:      # Roadmap Aushub: Grubensohle als Erde
+    _m = bpy.data.materials.new('Erde_Sohle'); _m.use_nodes = True
+    _p = _m.node_tree.nodes['Principled BSDF']; _p.inputs['Base Color'].default_value = lin('#7A5E43'); _p.inputs['Roughness'].default_value = 0.95
+    _g = bpy.data.objects['Grube_Boden']; _g.data.materials.clear(); _g.data.materials.append(_m)
+
+def _lin_alt(h):
     h = h.lstrip('#'); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
     return tuple(x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c) + (1.0,)
 
