@@ -224,3 +224,7 @@ Jobs: 1 Aushub c8141c82-25a9-4014-b8e0-7d38ddf183ee (Perspektive falsch: senkrec
 (Ausschnitt näher/anders), 3 EG c4a157bf-d35a-4404-8389-1ae8037d7b7f, 4 OG 7155b418-0b32-4383-afc8-5935f5cd6fdd,
 5 Dach 0d79e179-209a-42bc-81c2-652660dd64e9, 6 Fertig 1571c136-b1e4-453c-a643-beb200698166.
 Zusammensetzen: out/higgsfield/roadmap/zusammensetzen/ (roadmap.html + render.js, Design-System @sunnahmoschee, Fonts per npm).
+
+## 30.11. – Keller 9:16 (Ayman: „go“ + „aber detaillierter Prompt“), 3 Credits
+Job fa7ef9af-4e28-4bea-8edf-957a7d2814a9 → out/higgsfield/hochformat_916/4_keller_echt_4k.jpg. Prompt: PROMPT_KELLER_ZUR_FREIGABE.md.
+Prüfung: 1 Kanne, 5 Gläser, Bildschirm schwarz, keine Menschen/Schrift – passt.
