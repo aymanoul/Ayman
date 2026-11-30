@@ -23,6 +23,12 @@ if HOF_OFFEN and 'Hofdach_Schienen' in bpy.data.objects:
     if sch.animation_data: sch.animation_data_clear()
     sch['offen'] = 1.0; sch.update_tag()
 
+for _praefix in [x for x in os.environ.get('HERO_OHNE', '').split(',') if x]:   # Objekte für dieses Bild ausblenden
+    for _o in bpy.data.objects:
+        if _o.name.startswith(_praefix):
+            if _o.animation_data: _o.animation_data_clear()
+            _o.hide_render = True
+
 def lin(h):
     h = h.lstrip('#'); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
     return tuple(x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c) + (1.0,)
