@@ -1,0 +1,150 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<!--
+  STORY-VORLAGE  Masjid As-Sunnah (@sunnahmoschee)  ·  1080 x 1920, Export mit device_scale_factor 2 (2160 x 3840 JPG, Qualität 93)
+  Fonts: npm i @fontsource/montserrat @fontsource/amiri @fontsource/mirza @fortawesome/fontawesome-free  (node_modules neben dieser Datei)
+  Logos/Kalligrafie: aus dem Brand-Assets-Artifact laden (gleicher Ordner).
+  Jede <div class="c"> ist eine Story-Seite. Screenshot je Seite: clip y = 1920 * index.
+-->
+<style>
+@font-face{font-family:Mont;font-weight:400;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:Mont;font-weight:500;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Mont;font-weight:600;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Mont;font-weight:700;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Mont;font-weight:900;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:Mont;font-weight:400;font-style:italic;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-400-italic.woff2)}
+@font-face{font-family:Mont;font-weight:600;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-ext-600-normal.woff2);unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Amiri;font-weight:400;src:url(node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2)}
+@font-face{font-family:Amiri;font-weight:700;src:url(node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2)}
+@font-face{font-family:Mirza;font-weight:600;src:url(node_modules/@fontsource/mirza/files/mirza-arabic-600-normal.woff2)}
+@font-face{font-family:FAB;src:url(node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2)}
+@font-face{font-family:FAS;font-weight:900;src:url(node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2)}
+
+/* ---------- Tokens ---------- */
+:root{--navy:#212242;--deep:#0f1024;--gold:#CA9E4E;--gold2:#E2C27F;--cream:#F3E9D2;
+ --goldtext:linear-gradient(180deg,#F4E2B4 0%,#D9B26A 50%,#B08640 100%);
+ --goldfill:linear-gradient(170deg,#E9CD8E 0%,#CA9E4E 60%,#B5893C 100%);
+ --goldpill:linear-gradient(180deg,#E2C27F,#CA9E4E 55%,#B88A38)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;background:var(--deep)}
+
+/* ---------- Seite + Hintergrund ---------- */
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;background:
+ radial-gradient(ellipse 760px 620px at 50% 0%,rgba(226,194,127,.13),rgba(226,194,127,0) 70%),
+ linear-gradient(180deg,#14153a 0%,#1b1d45 45%,#15163a 75%,#0e0f26 100%)}
+.cal{position:absolute;right:-260px;top:250px;width:980px;opacity:.04}          /* Kalligrafie-Wasserzeichen (weiß) */
+
+/* ---------- Kopf: Logo-Lasche, Etikett, Titel ---------- */
+.tab{position:absolute;left:50%;top:0;transform:translateX(-50%);width:340px;height:150px;padding-top:6px;background:#fff;border-radius:0 0 30px 30px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);z-index:3}
+.tab img{width:270px}
+.chip{position:absolute;left:50%;transform:translateX(-50%);top:226px;padding:12px 28px;border-radius:40px;border:1.5px solid rgba(226,194,127,.75);background:rgba(10,11,30,.35);font-family:Mont;font-weight:700;font-size:22px;letter-spacing:.3em;color:var(--gold2);white-space:nowrap}
+.t{position:absolute;left:0;right:0;top:300px;text-align:center;font-family:Mont;font-weight:900;font-size:77px;line-height:1.06;color:#fff;letter-spacing:-.01em}
+.t span{color:var(--gold2)}                                                        /* 2. Zeile immer gold */
+/* optional: arabischer Titel (nur wenn gewünscht) – Mirza, Goldverlauf */
+.ar{position:absolute;left:0;right:0;text-align:center;direction:rtl;font-family:Mirza;font-weight:600;font-size:128px;line-height:1.25;background:var(--goldtext);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Karte mit Gold-Label (Hadith / Aussage) ---------- */
+.card{position:absolute;left:64px;right:64px;border-radius:28px;background:linear-gradient(160deg,rgba(33,34,66,.94),rgba(15,16,36,.94));border:1.5px solid rgba(202,158,78,.7);padding:44px 42px 30px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.lab{position:absolute;left:42px;top:0;transform:translateY(-50%);padding:10px 22px;border-radius:30px;background:var(--goldpill);font-family:Mont;font-weight:800;font-size:20px;letter-spacing:.2em;color:var(--deep);white-space:nowrap}
+.lab .s{font-family:Amiri;font-weight:400;letter-spacing:0;font-size:25px}         /* رضي الله عنه / رحمه الله */
+.card p{font-family:Mont;font-weight:500;font-size:32px;line-height:1.4;color:#fff}
+.card p b{font-weight:800;color:var(--gold2)}                                       /* Kernaussage gold + fett */
+.card p .n{font-weight:500;color:rgba(243,233,210,.8);font-size:30px}               /* Einleitung/Kontext */
+.src{margin-top:12px;font-family:Mont;font-weight:700;font-size:19px;letter-spacing:.2em;color:rgba(226,194,127,.85)}  /* QUELLE IN VERSALIEN */
+.card.q p{font-style:italic;font-weight:400;font-size:30px;color:rgba(243,233,210,.96)}   /* Gelehrten-Zitat kursiv */
+.card.q p b{font-style:italic}
+
+/* ---------- 2x2-Raster (z. B. vier Rechtsschulen) ---------- */
+.grid{position:absolute;left:64px;right:64px;display:grid;grid-template-columns:1fr 1fr;gap:44px 22px}
+.m{position:relative;border-radius:24px;background:linear-gradient(165deg,rgba(255,255,255,.085),rgba(255,255,255,.03));border:1.5px solid rgba(226,194,127,.45);padding:40px 28px 24px;min-height:300px;display:flex;flex-direction:column}
+.m .lab{left:26px;font-size:18px;padding:9px 18px}
+.m p{flex:1;font-family:Mont;font-weight:500;font-size:28.5px;line-height:1.36;color:#fff}
+.m p b{font-weight:800;color:var(--gold2)}
+.m .src{margin-top:10px;font-size:15.5px;letter-spacing:.14em;line-height:1.35}
+
+/* ---------- Goldene Hervorhebung (Konsens / Fazit) ---------- */
+.ij{position:absolute;left:64px;right:64px;border-radius:28px;padding:30px 36px 26px;background:var(--goldfill);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.ij h4{font-family:Mont;font-weight:900;font-size:22px;letter-spacing:.28em;color:var(--deep)}
+.ij p{margin-top:8px;font-family:Mont;font-weight:600;font-size:29px;line-height:1.36;color:#1a1408}
+.ij p b{font-weight:800}
+.ij .s2{margin-top:8px;font-family:Mont;font-weight:700;font-size:17px;letter-spacing:.2em;color:#3a2a0c}
+
+/* ---------- Großes Einzelzitat (eine Aussage pro Seite) ---------- */
+.qm{position:absolute;left:70px;font-family:Mont;font-weight:800;font-size:260px;line-height:1;background:var(--goldtext);-webkit-background-clip:text;background-clip:text;color:transparent;transform:skewX(-12deg);z-index:3}
+.big{position:absolute;left:60px;right:60px;padding:70px 62px 58px;border-radius:34px;background:linear-gradient(160deg,rgba(33,34,66,.92),rgba(15,16,36,.94));border:1.5px solid rgba(202,158,78,.65);box-shadow:0 30px 70px rgba(2,4,18,.45)}
+.big .q{font-family:Mont,Amiri;font-weight:600;font-size:52px;line-height:1.42;color:#F6F4EE}
+.big .q b{font-weight:800;color:var(--gold2)}
+.who{margin-top:44px;display:flex;align-items:center;gap:18px}
+.who span{display:inline-block;padding:13px 28px;border-radius:14px;border:1.5px solid rgba(226,194,127,.6);background:rgba(226,194,127,.10);font-family:Mont;font-weight:600;font-size:29px;color:var(--gold2)}
+.who em{font-style:normal;font-family:Amiri;font-size:32px;color:rgba(226,194,127,.85)}
+.big .src{margin-top:20px;font-size:20px}
+
+/* ---------- Illustration/Foto mit Beschriftung ---------- */
+.ph{position:absolute;left:40px;width:1000px;height:1000px;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 12%,#000 100%),linear-gradient(180deg,#000 0%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.lb{position:absolute;width:240px;font-family:Mont;line-height:1.22}
+.lb.l{text-align:right;width:200px}
+.lb b{display:block;font-weight:800;font-size:22px;letter-spacing:.2em;color:var(--gold2)}
+.lb span{display:block;margin-top:4px;font-weight:500;font-size:23px;color:rgba(243,233,210,.92)}
+/* Führungslinie im SVG: dunkle Unterlinie 7px (#0f1024, .75) + helle Linie 2.8px (#F3E9D2) + Punkt r 8.5 (#F3E9D2, Rand #0f1024) */
+
+/* ---------- Aufruf zum Teilen ---------- */
+.cta{position:absolute;left:64px;right:64px;border-radius:30px;padding:36px 40px 34px;background:var(--goldfill);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.cta h3{font-family:Mont;font-weight:900;font-size:50px;line-height:1.05;color:var(--deep)}
+.cta p{margin-top:12px;font-family:Mont;font-weight:600;font-size:29px;line-height:1.38;color:#2a1f0c}
+.cta .row{margin-top:22px;display:flex;gap:16px}
+.cta .row span{display:flex;align-items:center;gap:12px;padding:14px 22px;border-radius:40px;background:var(--deep);font-family:Mont;font-weight:700;font-size:23px;letter-spacing:.12em;color:#fff}
+.cta .row i{font-style:normal;font-family:FAS;font-weight:900;color:var(--gold2)}
+
+/* ---------- Fußzeile ---------- */
+.foot{position:absolute;left:0;right:0;bottom:44px;display:flex;align-items:center;justify-content:center;gap:18px;font-family:Mont;font-weight:500;font-size:27px;color:rgba(243,233,210,.85)}
+.foot .ic{display:flex;gap:10px}
+.foot .ic span{width:42px;height:42px;border-radius:10px;background:#fff;color:var(--navy);font-family:FAB;font-size:23px;display:flex;align-items:center;justify-content:center;line-height:1}
+</style></head><body>
+
+<!-- ===== Beispiel A: Hadith + 2x2-Raster + Konsens ===== -->
+<div class="c">
+ <div class="tab"><img src="logo-horizontal-navy.svg"></div><img class="cal" src="kalligrafie-weiss.svg">
+ <div class="chip">DIE VIER RECHTSSCHULEN</div>
+ <div class="t">DER BART IST PFLICHT<br><span>FÜR DEN MANN</span></div>
+ <div class="card" style="top:540px"><div class="lab">DER PROPHET ﷺ SAGTE</div>
+  <p>„Unterscheidet euch von den Götzendienern: <b>Lasst die Bärte reichlich wachsen</b> und kürzt die Schnurrbärte gründlich.“</p>
+  <div class="src">SAHIH AL-BUKHARI 5892</div></div>
+ <div class="grid" style="top:852px">
+  <div class="m"><div class="lab">HANAFITEN</div><p>„…“</p><div class="src">IBN AL-HUMAM · FATH AL-QADIR</div></div>
+  <div class="m"><div class="lab">MALIKITEN</div><p>„…“</p><div class="src">AD-DASUQI · HASCHIYA</div></div>
+  <div class="m"><div class="lab">SCHAFI'ITEN</div><p>„…“</p><div class="src">ASCH-SCHAFI'I · AL-UMM</div></div>
+  <div class="m"><div class="lab">HANBALITEN</div><p>„…“</p><div class="src">IBN TAIMIYYA · AL-FATAWA AL-KUBRA</div></div>
+ </div>
+ <div class="ij" style="top:1560px"><h4>DER KONSENS</h4><p>„… <b>…</b> …“</p><div class="s2">IBN HAZM · MARATIB AL-IDSCHMA'</div></div>
+ <div class="foot"><div class="ic"><span>&#xf167;</span><span>&#xf16d;</span><span>&#xe07b;</span></div>@sunnahmoschee</div>
+</div>
+
+<!-- ===== Beispiel B: eine große Gelehrten-Aussage ===== -->
+<div class="c">
+ <div class="tab"><img src="logo-horizontal-navy.svg"></div><img class="cal" src="kalligrafie-weiss.svg">
+ <div class="chip">DIE GELEHRTEN WARNEN</div>
+ <div class="t">EINE SÜNDE, DIE<br><span>DEN IMAN SCHWÄCHT</span></div>
+ <div class="qm" style="top:520px">„</div>
+ <div class="big" style="top:800px">
+  <div class="q">Das Rasieren des Bartes und sein Kürzen gehören zu den <b>Sünden und Verfehlungen</b>, die den Iman vermindern und schwächen …</div>
+  <div class="who"><span>— Schaikh Ibn Baz</span><em>رحمه الله</em></div>
+  <div class="src">MADSCHMU' FATAWA IBN BAZ · BAND 8, S. 380</div>
+ </div>
+ <div class="foot"><div class="ic"><span>&#xf167;</span><span>&#xf16d;</span><span>&#xe07b;</span></div>@sunnahmoschee</div>
+</div>
+
+<!-- ===== Beispiel C: Karte + Aufruf zum Teilen ===== -->
+<div class="c">
+ <div class="tab"><img src="logo-horizontal-navy.svg"></div><img class="cal" src="kalligrafie-weiss.svg">
+ <div class="chip">SUNNAH DES PROPHETEN ﷺ</div>
+ <div class="t">TITEL ZEILE EINS<br><span>ZEILE ZWEI</span></div>
+ <div class="card" style="top:560px"><div class="lab">ABU HURAIRA <span class="s">رضي الله عنه</span> SAGTE</div><p>„… <b>…</b> …“</p><div class="src">SAHIH AL-BUKHARI 0000</div></div>
+ <div class="card q" style="top:900px"><div class="lab">IBN AL-QAYYIM <span class="s">رحمه الله</span></div><p>„… <b>…</b> …“</p><div class="src">BUCH · BAND/SEITE</div></div>
+ <div class="cta" style="top:1405px"><h3>Teile diese Story!</h3><p>Wer auf etwas Gutes hinweist, bekommt den gleichen Lohn wie derjenige, der es tut.</p>
+  <div class="row"><span><i>&#xf1d8;</i>TEILEN</span><span><i>&#xf0c0;</i>FAMILIE &amp; FREUNDE</span></div></div>
+ <div class="foot"><div class="ic"><span>&#xf167;</span><span>&#xf16d;</span><span>&#xe07b;</span></div>@sunnahmoschee</div>
+</div>
+
+<script>Promise.all([document.fonts.ready,document.fonts.load('900 40px Mont'),document.fonts.load('600 40px Mirza','ل'),document.fonts.load('40px Amiri','ر'),document.fonts.load('40px FAB',''),document.fonts.load('900 40px FAS',''),...[...document.images].map(i=>i.decode().catch(()=>0))]).then(()=>{document.body.dataset.ok=1});</script>
+</body></html>
